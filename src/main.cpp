@@ -1,14 +1,16 @@
 #include <Arduino.h>
+#include <TFT_eSPI.h>
 
-#include "AppController.h"
-#include "Config.h"
-#include "DataStore.h"
-#include "InputManager.h"
-#include "SerialBridge.h"
-#include "IoService.h"
-#include "WifiService.h"
-#include "OtaManager.h"
-#include "VersionSwitcher.h"
+#include "../core/AppController.h"
+#include "../include/Config.h"
+#include "../core/DataStore.h"
+#include "../core/InputManager.h"
+#include "../core/SerialBridge.h"
+#include "../services/IoService.h"
+#include "../services/WifiService.h"
+#include "../services/OtaManager.h"
+#include "../services/VersionSwitcher.h"
+#include "../features/dashboards/HomeDashboard.h"
 
 using namespace BKOS;
 

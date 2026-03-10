@@ -1,9 +1,9 @@
-# ESP32 partition table for 8MB flash with large OTA slots (3MB app/script space)
-# Name,   Type, SubType, Offset,  Size, Flags
-nvs,      data, nvs,     0x9000,  0x6000,
-otadata,  data, ota,     0xf000,  0x2000,
-phy_init, data, phy,     0x11000, 0x1000,
-factory,  app,  factory, 0x12000, 1M,
-ota_0,    app,  ota_0,   0x212000, 3M,
-ota_1,    app,  ota_1,   0x812000, 3M,
-spiffs,   data, spiffs,  0xC12000, 1M,
+# Valid ESP32 8MB OTA partitions: 1MB factory, 3MB ota_0, 3MB ota_1, ~1MB spiffs
+# Name, Type, SubType, Offset, Size, Flags
+nvs, data, nvs,     0x9000,  0x4000,
+otadata, data, ota, 0xd000,  0x2000,
+phy_init, data, phy, 0xf000,  0x1000,
+factory, app, factory, 0x10000, 0x100000,
+ota_0, app, ota_0, 0x110000, 0x300000,
+ota_1, app, ota_1, 0x410000, 0x300000,
+spiffs, data, spiffs, 0x710000, 0x8F0000,
