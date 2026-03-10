@@ -1,0 +1,20 @@
+{
+  "versions": [
+    {
+      "id": "bkos4",
+      "name": "BKOS4 Original (Brendan)",
+      "url": "https://github.com/brennyc86/BKOS4/raw/main/firmware/BKOS4.bin",
+      "sha256": "upload_jouw_checksum",
+      "size": 0,
+      "description": "Rollback to stable BKOS4 - jouw versie"
+    },
+    {
+      "id": "bkos5c-v0.1",
+      "name": "BKOS5c v0.1 Claw",
+      "url": "https://raw.githubusercontent.com/brennyc86/BKOS5c/main/firmware/BKOS5c-v0.1.bin",
+      "sha256": "build_sha256",
+      "size": 0,
+      "description": "Scene UI + full Serial IO + OTA ready"
+    }
+  ]
+}

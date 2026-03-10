@@ -1,5 +1,5 @@
 #include "HomeDashboard.h"
-#include "HardwareConfig.h"
+#include "../../include/HardwareConfig.h"
 
 namespace BKOS {
 

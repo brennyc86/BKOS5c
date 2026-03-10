@@ -2,7 +2,7 @@
 
 #include <Arduino.h>
 #include <TFT_eSPI.h>
-#include "Types.h"
+#include "../include/Types.h"
 
 namespace BKOS {
 

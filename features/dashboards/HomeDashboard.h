@@ -1,7 +1,7 @@
 #pragma once
 
-#include "Scene.h"
-#include <TFT_eSPI.h>
+#include "../core/Scene.h"
+#include <TFT_eSPI.h>"
 
 namespace BKOS {
 
