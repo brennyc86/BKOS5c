@@ -4,15 +4,11 @@
 
 namespace BKOS {
 
-// Pin mapping placeholders; replace with actual CYD wiring once confirmed.
-struct HardwareConfig {
-    int tftCs = 10;
-    int tftDc = 9;
-    int tftRst = 14;
-    int touchCs = 16;
-    int sdCs = 15;
-};
-
-HardwareConfig &getHardwareConfig();
+constexpr uint8_t TOUCH_CS = 16;
+constexpr uint16_t TS_MINX = 200;
+constexpr uint16_t TS_MAXX = 3700;
+constexpr uint16_t TS_MINY = 200;
+constexpr uint16_t TS_MAXY = 3700;
+constexpr uint8_t kScreenRotation = 1;
 
 } // namespace BKOS

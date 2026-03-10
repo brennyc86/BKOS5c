@@ -1,7 +1,7 @@
 #include "SerialBridge.h"
 
-#include "Config.h"
-#include "Logging.h"
+#include "../include/Config.h"
+#include "../include/Logging.h"
 
 namespace BKOS {
 

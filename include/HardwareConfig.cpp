@@ -2,9 +2,8 @@
 
 namespace BKOS {
 
-static HardwareConfig config;
-
 HardwareConfig &getHardwareConfig() {
+    static HardwareConfig config;
     return config;
 }
 

@@ -4,7 +4,7 @@
 #include <vector>
 #include <TFT_eSPI.h>
 
-#include "Types.h"
+#include "../include/Types.h"
 #include "Scene.h"
 
 namespace BKOS {

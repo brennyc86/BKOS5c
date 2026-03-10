@@ -1,6 +1,6 @@
 #include "AppController.h"
-#include "Config.h"
-#include "HardwareConfig.h"
+#include "../include/Config.h"
+#include "../include/HardwareConfig.h"
 
 namespace BKOS {
 
