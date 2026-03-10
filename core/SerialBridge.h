@@ -4,7 +4,7 @@
 #include <functional>
 #include <vector>
 
-#include "Types.h"
+#include "../include/Types.h"
 
 namespace BKOS {
 
