@@ -6,15 +6,15 @@
 
 namespace BKOS {
 
+using IOCallback = std::function<void(const IOValue &)>;
+
 class IoService {
 public:
-    using Publisher = std::function<void(const IOValue &)>;
-
-    void begin(Publisher publisher);
+    void begin(IOCallback callback);
     void loop();
 
 private:
-    Publisher publisher_;
+    IOCallback callback_;
 };
 
 } // namespace BKOS

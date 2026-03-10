@@ -1,20 +1,16 @@
 #pragma once
 
-#include <functional>
-#include <string>
+#include <AsyncTCP.h>
+#include <ESPAsyncWebServer.h>
 
 namespace BKOS {
 
 class OtaManager {
 public:
-    using ProgressCallback = std::function<void(float)>;
-
     void begin();
-    void setProgressCallback(ProgressCallback cb);
-    void startDownload(const std::string &url);
-
+    void loop();
 private:
-    ProgressCallback callback_;
+    AsyncWebServer server{80};
 };
 
 } // namespace BKOS

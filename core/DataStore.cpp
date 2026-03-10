@@ -3,24 +3,19 @@
 namespace BKOS {
 
 void DataStore::setListener(Listener listener) {
-    listener_ = std::move(listener);
+    listener_ = listener;
 }
 
 void DataStore::updateIOValue(const IOValue &value) {
-    if (value.portId >= ports_.size()) {
-        return;
-    }
     ports_[value.portId] = value;
-    if (listener_) {
-        listener_(value);
-    }
+    if (listener_) listener_(value);
 }
 
 std::optional<IOValue> DataStore::getIOValue(uint8_t portId) const {
-    if (portId >= ports_.size()) {
-        return std::nullopt;
+    if (portId < kMaxIOPorts) {
+        return ports_[portId];
     }
-    return ports_[portId];
+    return std::nullopt;
 }
 
 } // namespace BKOS

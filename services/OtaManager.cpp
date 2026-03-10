@@ -1,18 +1,15 @@
-#include "OtaManager.h"
+#include "WifiService.h"
 
 namespace BKOS {
 
-void OtaManager::begin() {}
-
-void OtaManager::setProgressCallback(ProgressCallback cb) {
-    callback_ = std::move(cb);
+void OtaManager::begin() {
+    // Setup AsyncElegantOTA or ArduinoOTA
+    AsyncElegantOTA.begin(&server);
+    server.begin();
 }
 
-void OtaManager::startDownload(const std::string &url) {
-    (void)url;
-    if (callback_) {
-        callback_(0.0f);
-    }
+void OtaManager::loop() {
+    AsyncElegantOTA.loop();
 }
 
 } // namespace BKOS
